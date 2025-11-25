@@ -1,0 +1,40 @@
+{
+  "name": "heshmix",
+  "private": true,
+  "version": "3.0.0",
+  "description": "HeshMix v3 - The most powerful cross-chain privacy mixer (2025-2026)",
+  "scripts": {
+    "hardhat": "hardhat",
+    "compile": "hardhat compile",
+    "compile:circuits": "ts-node scripts/compile-circuit-plonk-v3.ts",
+    "mpc:init": "ts-node scripts/mpc-ceremony-coordinator-v3.ts init",
+    "mpc:contribute": "ts-node scripts/mpc-ceremony-coordinator-v3.ts contribute",
+    "mpc:verify-waste": "ts-node scripts/mpc-ceremony-coordinator-v3.ts verify-waste",
+    "mpc:aggregate": "ts-node scripts/mpc-ceremony-coordinator-v3.ts aggregate",
+    "mpc:finalize": "ts-node scripts/mpc-ceremony-coordinator-v3.ts finalize",
+    "generate:verifier:plonk": "ts-node scripts/generate-verifier-plonk.ts",
+    "dev:frontend": "cd frontend && next dev",
+    "build:frontend": "cd frontend && next build",
+    "lint:frontend": "cd frontend && next lint",
+    "deploy": "ts-node deploy/deploy-v3.ts",
+    "verify": "hardhat verify-zksync"
+  },
+  "devDependencies": {
+    "@matterlabs/hardhat-zksync-deploy": "^1.4.0",
+    "@matterlabs/hardhat-zksync-solc": "^1.4.0",
+    "@matterlabs/hardhat-zksync-verify": "^1.4.0",
+    "@types/node": "^20.11.30",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "hardhat": "^2.22.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@matterlabs/hardhat-zksync": "^1.4.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.11.1",
+    "snarkjs": "^0.7.5",
+    "zksync-ethers": "^6.9.0"
+  }
+}

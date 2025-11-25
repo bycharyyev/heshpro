@@ -1,0 +1,16 @@
+node_modules
+frontend/node_modules
+.env
+.env.local
+artifacts
+cache
+dist
+circuits/build
+.zksync-upgrades
+deployments
+*.log
+.DS_Store
+.next
+out
+coverage
+.vercel
